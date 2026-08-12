@@ -1,0 +1,34 @@
+{
+  "name": "Caminho do Louco - RPG de Hábitos",
+  "short_name": "Caminho do Louco",
+  "description": "Transforme suas tarefas e hábitos diários em uma jornada RPG. Ganhe XP, suba de nível, colecione itens e conquiste títulos.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#05020d",
+  "theme_color": "#0b0620",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "categories": ["games", "productivity", "lifestyle"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
